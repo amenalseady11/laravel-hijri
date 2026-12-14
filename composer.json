@@ -1,0 +1,59 @@
+{
+    "name": "amenalseady11/laravel-hijri",
+    "description": "Accurate Umm al-Qura Hijri dates for Laravel: Carbon macros, Hijri to Gregorian, Arabic and English month names, Blade directive, validation rule and Eloquent cast.",
+    "keywords": [
+        "laravel",
+        "hijri",
+        "umm-al-qura",
+        "islamic-calendar",
+        "carbon",
+        "arabic",
+        "saudi"
+    ],
+    "homepage": "https://github.com/amenalseady11/laravel-hijri",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ameen Naji",
+            "homepage": "https://github.com/amenalseady11",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-intl": "*",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ameen\\Hijri\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ameen\\Hijri\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ameen\\Hijri\\HijriServiceProvider"
+            ],
+            "aliases": {
+                "Hijri": "Ameen\\Hijri\\Facades\\Hijri"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
